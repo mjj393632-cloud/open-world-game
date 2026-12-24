@@ -1,5 +1,9 @@
 # Saltwind Vale
 
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/mjj393632-cloud/open-world-game/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/mjj393632-cloud/open-world-game/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+
 An original open-world courier adventure in the browser: one hand-built island,
 six landmarks, a brass scooter, and a storm-darkened chain of beacons to relight.
 
